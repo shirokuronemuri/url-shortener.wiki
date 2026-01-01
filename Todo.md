@@ -5,3 +5,4 @@ Url-shortener todo:
 - Add rate limits on app side and nginx side for tokens and redirects
 - Improve logging
 - block local urls
+- (maybe?) add google safe browsing check to prevent abuse
