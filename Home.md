@@ -1,4 +1,6 @@
 Url-shortener todo:
+- add CACHE on redirects
+- add rate limiting through redis
 - Add token revocation by admin
 - Add test suite
 - add redirect visit counter
