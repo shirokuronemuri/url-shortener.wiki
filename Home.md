@@ -6,3 +6,5 @@ Url-shortener todo:
 - Improve logging
 - block local urls
 - (maybe?) add google safe browsing check to prevent abuse
+
+- write a proper client
