@@ -4,6 +4,6 @@ Url-shortener todo:
 - Add token revocation by admin
 - Add test suite
 - ~~add redirect visit counter~~
-- block local urls
+- ~~block local urls~~
 - (in 100 years) add google safe browsing check to prevent abuse
 - write a proper client
