@@ -7,3 +7,6 @@ Url-shortener todo:
 - ~~block local urls~~
 - (in 100 years) add google safe browsing check to prevent abuse
 - write a proper client
+
+in case if proper client is ever made:
+- add replace api keys with users
