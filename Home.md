@@ -3,12 +3,15 @@ Url-shortener todo:
 - add config values validation
 - ~~add CACHE on redirects~~
 - add rate limiting through redis and nginx
-- Add token revocation by admin
 - Add test suite
 - ~~add redirect visit counter~~
 - ~~block local urls~~
-- (in 100 years) add google safe browsing check to prevent abuse
-- write a proper client
 
-in case if proper client is ever made:
-- add replace api keys with users
+more stuff in case I have tons of time and this turns into 1m$ startup:
+- write a proper client
+- replace api keys with users or use both
+- reputation scoring tokens based on whois lookup and whether link is suspicious
+- google safe browsing check to prevent abuse
+- sending auto notifications through discord/telegram
+- token revocation by admin
+- admin panel
