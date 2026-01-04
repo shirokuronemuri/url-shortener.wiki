@@ -1,4 +1,5 @@
 Url-shortener todo:
+- refactor getAll service functions
 - add config values validation
 - ~~add CACHE on redirects~~
 - add rate limiting through redis and nginx
