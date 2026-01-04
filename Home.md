@@ -13,5 +13,5 @@ more stuff in case I have tons of time and this turns into 1m$ startup:
 - reputation scoring tokens based on whois lookup and whether link is suspicious
 - google safe browsing check to prevent abuse
 - sending auto notifications through discord/telegram
-- token revocation by admin
+- ~~token revocation by admin~~
 - admin panel
