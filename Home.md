@@ -1,4 +1,5 @@
 Url-shortener todo:
+- typed config service
 - refactor getAll service functions
 - ~~add config values validation~~
 - ~~add CACHE on redirects~~
