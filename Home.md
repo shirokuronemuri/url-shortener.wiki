@@ -3,7 +3,7 @@ Url-shortener todo:
 - ~~refactor getAll service functions~~
 - ~~add config values validation~~
 - ~~add CACHE on redirects~~
-- add rate limiting through redis and nginx
+- ~~add rate limiting~~
 - Add test suite
 - ~~add redirect visit counter~~
 - ~~block local urls~~
