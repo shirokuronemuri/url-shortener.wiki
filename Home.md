@@ -8,7 +8,6 @@ Url-shortener todo:
 - ~~add redirect visit counter~~
 - ~~block local urls~~
 - replace interceptor with helper to fix swagger schema incompatibilities
-- rewrite integration tests to isolate modules
 - add swagger method descriptions, error schemas
 
 more stuff in case I have tons of time and this turns into 1m$ startup:
