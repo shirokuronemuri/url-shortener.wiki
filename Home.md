@@ -4,9 +4,11 @@ Url-shortener todo:
 - ~~add config values validation~~
 - ~~add CACHE on redirects~~
 - ~~add rate limiting~~
-- Add test suite
+- ~~Add test suite~~
 - ~~add redirect visit counter~~
 - ~~block local urls~~
+- replace interceptor with helper to fix swagger
+- rewrite integration tests to isolate modules
 
 more stuff in case I have tons of time and this turns into 1m$ startup:
 - write a proper client
