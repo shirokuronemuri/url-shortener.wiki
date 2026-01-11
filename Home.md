@@ -7,8 +7,9 @@ Url-shortener todo:
 - ~~Add test suite~~
 - ~~add redirect visit counter~~
 - ~~block local urls~~
-- replace interceptor with helper to fix swagger schema incompatibilities
-- add swagger method descriptions, error schemas
+- ~~replace interceptor with helper to fix swagger schema incompatibilities~~
+- ~~add swagger method descriptions~~
+- add swagger error schemas
 
 more stuff in case I have tons of time and this turns into 1m$ startup:
 - write a proper client
